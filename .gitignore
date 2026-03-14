@@ -1,0 +1,70 @@
+# Arduino / IoT Projects .gitignore
+
+# Compiled binaries
+*.elf
+*.hex
+*.bin
+*.eep
+*.map
+*.o
+*.d
+
+# Build directories
+build/
+build-*/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node.js (if applicable)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.development
+
+# Laravel (if applicable)
+/vendor/
+storage/logs/*.log
+bootstrap/cache/
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# General
+*.bak
+*.backup
